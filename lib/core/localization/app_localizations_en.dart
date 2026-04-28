@@ -16,4 +16,25 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get password => 'Password';
+
+  @override
+  String get welcome => 'Welcome Back!';
+
+  @override
+  String get loginBody => 'Login in to your account';
+
+  @override
+  String get userRequired => 'User is required';
+
+  @override
+  String get invalidCredentials => 'Invalid user Or Invalid Password';
+
+  @override
+  String get passwordRequired => 'Password is required';
+
+  @override
+  String get invalidPassword => 'Invalid Password';
+
+  @override
+  String get loginSuccess => 'Login successful';
 }

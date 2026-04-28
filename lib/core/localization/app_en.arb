@@ -1,5 +1,14 @@
 {
   "login": "Login",
   "user": "User",
-  "password": "Password"
+  "password": "Password",
+  "welcome":"Welcome Back!",
+  "loginBody":"Login in to your account",
+  "userRequired": "User is required",
+  "invalidCredentials": "Invalid user Or Invalid Password",
+  "passwordRequired": "Password is required",
+  "invalidPassword": "Invalid Password",
+  "loginSuccess": "Login successful"
+
+
 }

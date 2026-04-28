@@ -16,4 +16,26 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get password => 'كلمة المرور';
+
+  @override
+  String get welcome => 'مرحبًا بعودتك!';
+
+  @override
+  String get loginBody => 'قم بتسجيل الدخول إلى حسابك';
+
+  @override
+  String get userRequired => 'اسم المستخدم مطلوب';
+
+  @override
+  String get invalidCredentials =>
+      'اسم المستخدم غير صحيح او كلمة المرور غير صحيح';
+
+  @override
+  String get passwordRequired => 'كلمة المرور مطلوبة';
+
+  @override
+  String get invalidPassword => 'كلمة المرور غير صحيح';
+
+  @override
+  String get loginSuccess => 'تم تسجيل الدخول بنجاح';
 }

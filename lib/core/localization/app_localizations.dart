@@ -115,6 +115,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Password'**
   String get password;
+
+  /// No description provided for @welcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome Back!'**
+  String get welcome;
+
+  /// No description provided for @loginBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Login in to your account'**
+  String get loginBody;
+
+  /// No description provided for @userRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'User is required'**
+  String get userRequired;
+
+  /// No description provided for @invalidCredentials.
+  ///
+  /// In en, this message translates to:
+  /// **'Invalid user Or Invalid Password'**
+  String get invalidCredentials;
+
+  /// No description provided for @passwordRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Password is required'**
+  String get passwordRequired;
+
+  /// No description provided for @invalidPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Invalid Password'**
+  String get invalidPassword;
+
+  /// No description provided for @loginSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Login successful'**
+  String get loginSuccess;
 }
 
 class _AppLocalizationsDelegate

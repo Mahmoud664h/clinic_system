@@ -9,18 +9,17 @@ void main() {
 
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
-    
 
   @override
   Widget build(BuildContext context) {
     String appLanguage = 'en';
     return MaterialApp.router(
-       debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner: false,
 
       theme: AppTheme.lightTheme,
-      locale:Locale(appLanguage),
-       localizationsDelegates:AppLocalizations.localizationsDelegates,
-      supportedLocales:  AppLocalizations.supportedLocales,
+      locale: Locale(appLanguage),
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
       routerConfig: AppRouter.router,
     );
   }
