@@ -8,7 +8,22 @@
   "invalidCredentials": "اسم المستخدم غير صحيح او كلمة المرور غير صحيح",
   "passwordRequired": "كلمة المرور مطلوبة",
   "invalidPassword": "كلمة المرور غير صحيح",
-  "loginSuccess": "تم تسجيل الدخول بنجاح"
+  "loginSuccess": "تم تسجيل الدخول بنجاح",
+  "dashboard": "لوحة التحكم",
+  "dashboardSubtitle": "إدارة العيادة ومتابعة الأنشطة اليومية",
+  "totalPatients": "إجمالي المرضى",
+  "todayAppointments": "مواعيد اليوم",
+  "activeDoctors": "الأطباء النشطون",
+  "revenue": "الإيرادات",
+  "confirmed": "مؤكد",
+  "pending": "قيد الانتظار",
+  "cancelled": "تم الإلغاء",
+  "todayAppointments": "مواعيد اليوم",
+  "appointments": "المواعيد",
+  "patients": "مرضى",
+  "doctors": "الأطباء",
+  "settings": "إعدادات",
+  "logout": "تسجيل خروج"
 
 
 }

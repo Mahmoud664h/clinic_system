@@ -1,4 +1,4 @@
-import 'package:clinic_system/core/localization/app_localizations.dart';
+import 'package:clinic_system/core/extensions/context_extensions.dart';
 import 'package:clinic_system/core/routing/routes.dart';
 import 'package:clinic_system/core/theme/app_text_styles.dart';
 import 'package:clinic_system/core/utils/app_snackbar.dart';
@@ -41,8 +41,6 @@ class _LoginFormState extends State<LoginForm> {
 
   @override
   Widget build(BuildContext context) {
-    final translateText = AppLocalizations.of(context)!;
-
     return BlocConsumer<LoginCubit, LoginState>(
       listener: (context, state) {
         if (state is LoginSuccess) {
@@ -51,7 +49,7 @@ class _LoginFormState extends State<LoginForm> {
 
         if (state is LoginError) {
           if (!context.mounted) return;
-          AppSnackbar.showError(context, translateText.invalidCredentials);
+          AppSnackbar.showError(context, context.tr.invalidCredentials);
         }
       },
       builder: (context, state) {
@@ -62,13 +60,13 @@ class _LoginFormState extends State<LoginForm> {
             children: [
               //welcome text
               Text(
-                translateText.welcome,
+                context.tr.welcome,
                 style: Theme.of(context).textTheme.headlineMedium,
               ),
               const SizedBox(height: 8),
               //welcome text
               Text(
-                translateText.loginBody,
+                context.tr.loginBody,
                 style: Theme.of(context).textTheme.bodyMedium,
               ),
 
@@ -78,9 +76,9 @@ class _LoginFormState extends State<LoginForm> {
               CustomTextFormField(
                 enabled: state is! LoginLoading,
                 controller: userController,
-                labelText: translateText.user,
+                labelText: context.tr.user,
                 validator: (value) =>
-                    Validators.user(translateText: translateText, value: value),
+                    Validators.user(translateText: context.tr, value: value),
                 textInputAction: TextInputAction.next,
                 onFieldSubmitted: (_) => FocusScope.of(context).nextFocus(),
               ),
@@ -91,10 +89,10 @@ class _LoginFormState extends State<LoginForm> {
               CustomTextFormField(
                 enabled: state is! LoginLoading,
                 controller: passwordController,
-                labelText: translateText.password,
+                labelText: context.tr.password,
                 obscureText: showPassword,
                 validator: (value) => Validators.password(
-                  translateText: translateText,
+                  translateText: context.tr,
                   value: value,
                 ),
                 textInputAction: TextInputAction.done,
@@ -115,10 +113,7 @@ class _LoginFormState extends State<LoginForm> {
                   onPressed: state is LoginLoading ? null : _submit,
                   widget: state is LoginLoading
                       ? LoadingIndicator()
-                      : Text(
-                          translateText.login,
-                          style: AppTextStyles.whiteTitle,
-                        ),
+                      : Text(context.tr.login, style: AppTextStyles.whiteTitle),
                 ),
               ),
             ],

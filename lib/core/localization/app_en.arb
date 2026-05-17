@@ -8,7 +8,24 @@
   "invalidCredentials": "Invalid user Or Invalid Password",
   "passwordRequired": "Password is required",
   "invalidPassword": "Invalid Password",
-  "loginSuccess": "Login successful"
+  "loginSuccess": "Login successful",
+  "dashboard": "Dashboard",
+  "dashboardSubtitle": "Manage your clinic and monitor daily activities",
+  "totalPatients": "Total Patients",
+  "todayAppointments": "Today's Appointments",
+  "activeDoctors": "Active Doctors",
+  "revenue": "Revenue",
+  "confirmed": "Confirmed",
+  "pending": "Pending",
+  "cancelled": "Cancelled",
+  "todayAppointments": "Today's Appointments",
+  "appointments": "Appointments",
+  "patients": "Patients",
+  "doctors": "Doctors",
+  "settings": "Settings",
+  "logout": "Logout"
+  
+
 
 
 }

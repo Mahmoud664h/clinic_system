@@ -37,4 +37,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get loginSuccess => 'Login successful';
+
+  @override
+  String get dashboard => 'Dashboard';
+
+  @override
+  String get dashboardSubtitle =>
+      'Manage your clinic and monitor daily activities';
+
+  @override
+  String get totalPatients => 'Total Patients';
+
+  @override
+  String get todayAppointments => 'Today\'s Appointments';
+
+  @override
+  String get activeDoctors => 'Active Doctors';
+
+  @override
+  String get revenue => 'Revenue';
+
+  @override
+  String get confirmed => 'Confirmed';
+
+  @override
+  String get pending => 'Pending';
+
+  @override
+  String get cancelled => 'Cancelled';
+
+  @override
+  String get appointments => 'Appointments';
+
+  @override
+  String get patients => 'Patients';
+
+  @override
+  String get doctors => 'Doctors';
+
+  @override
+  String get settings => 'Settings';
+
+  @override
+  String get logout => 'Logout';
 }

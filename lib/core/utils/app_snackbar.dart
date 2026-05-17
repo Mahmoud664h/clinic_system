@@ -10,7 +10,7 @@ class AppSnackbar {
   }) {
     final snackBar = SnackBar(
       behavior: SnackBarBehavior.floating,
-      backgroundColor: backgroundColor ?? AppColors.primary,
+      backgroundColor: backgroundColor ?? AppColors.primaryColor,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       margin: const EdgeInsets.all(16),
       content: Row(

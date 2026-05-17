@@ -64,7 +64,7 @@ class CustomTextFormField extends StatelessWidget {
           vertical: 14,
         ),
         enabledBorder: builtDecorationBorder(AppColors.greyColor),
-        focusedBorder: builtDecorationBorder(AppColors.primary),
+        focusedBorder: builtDecorationBorder(AppColors.primaryColor),
         errorBorder: builtDecorationBorder(AppColors.redColor),
         focusedErrorBorder: builtDecorationBorder(AppColors.redColor),
         hintText: hintText,
